@@ -4,8 +4,82 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#8B1E2D">
 <title>Christmas Dinner 2026</title>
-<style>body{font-family:system-ui,sans-serif;background:#fbf6ec;color:#2b1d14;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center;padding:1rem}h1{color:#8b1a1a}</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%84%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
-<body><main><h1>Christmas Dinner 2026</h1><p>The meal plan is coming soon.</p></main></body>
+<body>
+<a class="skip" href="#comments">Skip to comments</a>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow" id="hero-dates">December 24 &amp; 25, 2026</p>
+    <h1 id="title">Christmas Dinner 2026</h1>
+    <p class="lede" id="subtitle"></p>
+    <nav class="jump" aria-label="Jump to">
+      <a href="#eve">Christmas Eve</a>
+      <a href="#day">Christmas Day</a>
+      <a href="#who">Who's doing what</a>
+      <a href="#comments">Comments</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="sample-banner" id="sample-banner" hidden>Sample data: the real plan is coming soon.</p>
+
+  <section aria-label="Dinners" class="events" id="events">
+    <p class="loading">Loading the plan…</p>
+  </section>
+
+  <section class="section" id="who" aria-labelledby="who-h">
+    <h2 id="who-h">Who's doing what</h2>
+    <p class="hint">Find your name to see all your jobs across both nights.</p>
+    <div class="table-wrap"><table class="who-table" id="who-table">
+      <thead><tr><th scope="col">Person</th><th scope="col">Christmas Eve</th><th scope="col">Christmas Day</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+  </section>
+
+  <section class="section" id="notes" aria-labelledby="notes-h">
+    <h2 id="notes-h">Notes</h2>
+    <dl class="notes" id="notes-list"></dl>
+  </section>
+
+  <section class="section comments" id="comments" aria-labelledby="comments-h">
+    <h2 id="comments-h">Comments &amp; suggestions</h2>
+    <p class="hint">Got a question, a swap or an idea? Post it here. Ruston will update the plan once everyone agrees.</p>
+    <form id="comment-form" novalidate>
+      <div class="field">
+        <label for="c-name">Your name</label>
+        <input id="c-name" name="name" maxlength="50" autocomplete="given-name" required>
+      </div>
+      <div class="field">
+        <label for="c-body">Comment</label>
+        <textarea id="c-body" name="body" maxlength="1000" rows="4" required></textarea>
+        <p class="counter" id="c-count" aria-live="polite">0 / 1000</p>
+      </div>
+      <div class="hp" aria-hidden="true">
+        <label for="c-website">Website</label>
+        <input id="c-website" name="website" tabindex="-1" autocomplete="off">
+      </div>
+      <button type="submit" id="c-submit">Post comment</button>
+      <p class="form-msg" id="c-msg" role="status" aria-live="polite"></p>
+    </form>
+    <h3 class="visually-hidden">All comments</h3>
+    <ol class="comment-list" id="comment-list" aria-live="polite"></ol>
+    <p class="loading" id="comments-loading">Loading comments…</p>
+  </section>
+</main>
+
+<footer class="foot"><div class="wrap">Made with love (and leftovers) for the family. 🎄</div></footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script src="comments.js"></script>
+</body>
 </html>

@@ -1,28 +1,90 @@
 {
-  "title": "",
-  "subtitle": "",
-  "guests": [],
-  "notes": [],
+  "sample": true,
+  "title": "The Panabaker Family Christmas 2026",
+  "subtitle": "Two dinners, one big family. Here's who's cooking what.",
+  "guests": ["Ruston", "Jackie", "Grandma", "Grandpa", "Aunt Sue", "Uncle Mike", "Emma", "Liam", "Noah"],
+  "notes": [
+    { "title": "Dress code", "text": "Christmas Eve: ugly sweaters encouraged. Christmas Day: comfy-smart." },
+    { "title": "Traditions", "text": "Crackers before the main course, and Grandpa reads 'The Night Before Christmas' after dessert." },
+    { "title": "Dietary needs", "text": "Aunt Sue is gluten-free and Noah has a nut allergy. Dishes are tagged GF / V / DF / NF." },
+    { "title": "Containers", "text": "" }
+  ],
   "events": [
     {
       "id": "eve",
       "name": "Christmas Eve",
       "date": "2026-12-24",
-      "host": "",
-      "location": "",
-      "times": { "arrive": "", "dinner": "" },
-      "menu": [],
-      "roles": []
+      "host": "Ruston & Jackie",
+      "location": "Ruston & Jackie's house",
+      "times": { "arrive": "4:30 pm", "dinner": "6:00 pm" },
+      "menu": [
+        { "course": "Appetizers", "items": [
+          { "dish": "Charcuterie board", "by": "Uncle Mike" },
+          { "dish": "Shrimp cocktail", "by": "Jackie", "tags": ["GF", "DF"] },
+          { "dish": "Veggie platter & dip", "by": "Emma", "tags": ["V", "GF", "NF"] }
+        ]},
+        { "course": "Mains", "items": [
+          { "dish": "Tourtière", "by": "Grandma" },
+          { "dish": "Baked ham with maple glaze", "by": "Ruston", "tags": ["GF", "DF", "NF"] }
+        ]},
+        { "course": "Sides", "items": [
+          { "dish": "Scalloped potatoes", "by": "Aunt Sue", "tags": ["GF", "V"] },
+          { "dish": "Green salad", "by": "" }
+        ]},
+        { "course": "Desserts", "items": [
+          { "dish": "Butter tarts", "by": "Grandma", "tags": ["V"] },
+          { "dish": "Gingerbread cookies", "by": "Liam & Noah", "tags": ["V", "NF"] }
+        ]},
+        { "course": "Drinks", "items": [
+          { "dish": "Mulled wine", "by": "Uncle Mike" },
+          { "dish": "Hot chocolate bar (kids)", "by": "Jackie" }
+        ]}
+      ],
+      "roles": [
+        { "task": "Table setting", "who": "Emma" },
+        { "task": "Pick up Grandma & Grandpa", "who": "Ruston" },
+        { "task": "Kids' table supervisor", "who": "Aunt Sue" },
+        { "task": "Dishes & cleanup", "who": "Uncle Mike & Liam" },
+        { "task": "Music playlist", "who": "" }
+      ]
     },
     {
       "id": "day",
       "name": "Christmas Day",
       "date": "2026-12-25",
-      "host": "",
-      "location": "",
-      "times": { "arrive": "", "dinner": "" },
-      "menu": [],
-      "roles": []
+      "host": "Grandma & Grandpa",
+      "location": "Grandma & Grandpa's house",
+      "times": { "arrive": "2:00 pm", "dinner": "" },
+      "menu": [
+        { "course": "Appetizers", "items": [
+          { "dish": "Cheese & crackers", "by": "Aunt Sue", "tags": ["V"] }
+        ]},
+        { "course": "Mains", "items": [
+          { "dish": "Roast turkey", "by": "Grandpa", "tags": ["GF", "DF", "NF"] },
+          { "dish": "Gluten-free stuffing", "by": "Jackie", "tags": ["GF"] },
+          { "dish": "Classic stuffing", "by": "Grandma" }
+        ]},
+        { "course": "Sides", "items": [
+          { "dish": "Mashed potatoes", "by": "Ruston", "tags": ["GF", "V", "NF"] },
+          { "dish": "Roasted Brussels sprouts", "by": "Emma", "tags": ["GF", "V", "DF"] },
+          { "dish": "Cranberry sauce", "by": "Grandma", "tags": ["GF", "V", "DF", "NF"] },
+          { "dish": "Gravy", "by": "Grandpa" }
+        ]},
+        { "course": "Desserts", "items": [
+          { "dish": "Trifle", "by": "Jackie", "tags": ["V"] },
+          { "dish": "Pumpkin pie", "by": "" }
+        ]},
+        { "course": "Drinks", "items": [
+          { "dish": "Wine & sparkling cider", "by": "Uncle Mike" }
+        ]}
+      ],
+      "roles": [
+        { "task": "Turkey in the oven by 10 am", "who": "Grandpa" },
+        { "task": "Table setting & crackers", "who": "Liam & Noah" },
+        { "task": "Carving", "who": "Uncle Mike" },
+        { "task": "Dishes & cleanup", "who": "Ruston & Emma" },
+        { "task": "Leftover containers", "who": "" }
+      ]
     }
   ]
 }

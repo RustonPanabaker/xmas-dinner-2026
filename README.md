@@ -13,9 +13,21 @@ Family meal-plan page for Christmas Eve (Dec 24) and Christmas Day (Dec 25), wit
 | Path | Purpose |
 |---|---|
 | `content/content.json` | **The only file edited for plan changes** (menu, dish owners, roles, notes). Empty fields render as "TBD". |
-| `index.html` | Page layout, styles and script. |
+| `index.html` | Page structure. |
+| `styles.css` | Look and feel (tokens documented in `STYLE.md`). |
+| `app.js` | Renders the plan and the generated "Who's doing what" table from `content.json`. |
+| `comments.js` | Comment form + list (plain text only, name remembered, 30 s client rate limit). |
+| `config.js` | URL of the comments web app. |
+| `STYLE.md` | Style guide: palette, type, components, voice. |
 | `apps-script/Code.gs` | Comments backend. GET lists comments; POST adds one (honeypot, 30 s per-browser rate limit, length caps). |
 | `robots.txt` | Blocks crawlers; the page also has `noindex`. |
+
+## Content format notes
+
+- `"sample": true` shows a "Sample data" banner — remove it when the real plan goes in.
+- `by` / `who` can name several people: `"Liam & Noah"`, `"Ruston, Emma"`.
+- Optional `tags` per dish: `GF`, `V`, `VG`, `DF`, `NF`.
+- Any empty string or empty list shows as a TBD chip; unassigned dishes/jobs also appear in a "Still needed" row.
 
 ## Update the plan
 
