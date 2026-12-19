@@ -1,10 +1,11 @@
 /**
  * Xmas 2026 Dinner – comments backend.
- * Paste into Extensions → Apps Script of the "Xmas 2026 Dinner – Comments" sheet,
- * then Deploy → New deployment → Web app (Execute as: Me, Who has access: Anyone).
+ * Create a new project at https://script.google.com (or Extensions → Apps Script in the sheet),
+ * paste this in, then Deploy → New deployment → Web app (Execute as: Me, Who has access: Anyone).
  *
  * Sheet "comments" columns: id | created_at | name | body | addressed
  */
+const SHEET_ID = '1Ke2nbsp36hfjfejG0OtXqCNiM3sW6SQ-xyQYoMgIPN8';
 const SHEET = 'comments';
 const MAX_NAME = 50;
 const MAX_BODY = 1000;
@@ -12,7 +13,7 @@ const PER_CLIENT_SECONDS = 30;   // 1 post per 30 s per browser
 const GLOBAL_MAX_PER_10MIN = 30; // hard cap across everyone
 
 function doGet() {
-  const sh = SpreadsheetApp.getActive().getSheetByName(SHEET);
+  const sh = SpreadsheetApp.openById(SHEET_ID).getSheetByName(SHEET);
   const rows = sh.getLastRow() > 1
     ? sh.getRange(2, 1, sh.getLastRow() - 1, 5).getValues()
     : [];
@@ -51,7 +52,7 @@ function doPost(e) {
   try {
     const id = Utilities.getUuid().slice(0, 8);
     const now = new Date();
-    SpreadsheetApp.getActive().getSheetByName(SHEET)
+    SpreadsheetApp.openById(SHEET_ID).getSheetByName(SHEET)
       .appendRow([id, now, safeCell(name), safeCell(body), false]);
     cache.put(clientKey, '1', PER_CLIENT_SECONDS);
     cache.put('global', String(globalCount + 1), 600);

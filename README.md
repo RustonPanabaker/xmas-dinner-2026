@@ -31,5 +31,5 @@ Rule: comments never change the plan automatically; Ruston approves every edit.
 
 ## Changing the Apps Script
 
-Edit `apps-script/Code.gs`, paste it into the Sheet's Extensions → Apps Script, then
+Edit `apps-script/Code.gs`, paste it into the Apps Script project (script.google.com), then
 Deploy → Manage deployments → edit → Version: New version. The `/exec` URL stays the same.
