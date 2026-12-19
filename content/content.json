@@ -1,0 +1,28 @@
+{
+  "title": "",
+  "subtitle": "",
+  "guests": [],
+  "notes": [],
+  "events": [
+    {
+      "id": "eve",
+      "name": "Christmas Eve",
+      "date": "2026-12-24",
+      "host": "",
+      "location": "",
+      "times": { "arrive": "", "dinner": "" },
+      "menu": [],
+      "roles": []
+    },
+    {
+      "id": "day",
+      "name": "Christmas Day",
+      "date": "2026-12-25",
+      "host": "",
+      "location": "",
+      "times": { "arrive": "", "dinner": "" },
+      "menu": [],
+      "roles": []
+    }
+  ]
+}
