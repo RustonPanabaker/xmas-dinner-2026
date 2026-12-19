@@ -5,7 +5,7 @@ Family meal-plan page for Christmas Eve (Dec 24) and Christmas Day (Dec 25), wit
 - **Live page:** https://rustonpanabaker.github.io/xmas-dinner-2026/
 - **Hosting:** GitHub Pages, served from the `gh-pages` branch (static files, no build step).
 - **Comments:** stored in the Google Sheet "Xmas 2026 Dinner – Comments"
-  (columns `id | created_at | name | body | addressed`) behind a Google Apps Script
+  (columns `id | created_at | name | body | addressed`; sheet timezone is UTC so timestamps round-trip correctly — do not change it) behind a Google Apps Script
   web app (`apps-script/Code.gs`).
 
 ## Layout
